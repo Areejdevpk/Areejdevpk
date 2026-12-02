@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Areejdevpk">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=52&duration=2500&pause=2000&color=075851&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Areej+Fatima" alt="Areej Fatima"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=52&duration=2500&pause=2000&color=14B8A6&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Areej+Fatima" alt="Areej Fatima"/>
 </a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=26&duration=2500&pause=2000&color=387973&center=true&vCenter=true&repeat=false&width=600&height=45&lines=Flutter+%26+Android+Developer" alt="Flutter & Android Developer"/>
