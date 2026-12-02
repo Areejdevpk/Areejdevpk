@@ -1,17 +1,17 @@
 <div align="center">
 
-# Areej Fatima
-
-### Flutter & Android Developer
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=520&height=40&lines=Building+mobile+apps+for+real+users;Flutter+%7C+Kotlin+%7C+Firebase;Gemini+AI+%7C+REST+APIs" alt="Typing animation"/>
+<a href="https://github.com/Areejdevpk">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=48&duration=2500&pause=2000&color=0D9488&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Areej+Fatima" alt="Areej Fatima"/>
 </a>
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=26&duration=2500&pause=2000&color=0D9488&center=true&vCenter=true&repeat=false&width=600&height=45&lines=Flutter+%26+Android+Developer" alt="Flutter & Android Developer"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=14B8A6&center=true&vCenter=true&width=560&height=35&lines=Building+mobile+apps+for+real+users;Flutter+%7C+Kotlin+%7C+Firebase;Gemini+AI+%7C+REST+APIs" alt="Taglines"/>
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areejdev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://areejdev-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://areejdev-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:areejdev.pk@gmail.com)
 
 </div>
@@ -30,6 +30,38 @@ Flutter & Android Developer with **1+ year of production experience** building a
 
 ---
 
+## 🚀 Featured Projects
+
+### 📚 Board Vibes: Educational Platform
+[![Google Play](https://img.shields.io/badge/Live_on_Google_Play-0F766E?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.areej.board_vibes&pcampaignid=web_share)
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/boardvibes)
+
+*Personal project* · `Flutter` `Dart` `Provider` `Firebase` `AdMob` `Local Notifications` `AI`
+
+- **Problem:** Students need accessible learning resources and progress tracking, even offline.
+- **Solution:** Independently developed and published a Flutter app with AI-assisted learning, offline progress tracking, and multi-profile support.
+- **Impact:** Delivered an offline-friendly learning platform, published on the Google Play Store.
+
+### 🧠 UniFlow: AI Student Productivity App
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Uniflow)
+
+*Contract project* · `Kotlin` `Gemini AI` `CameraX` `ML Kit OCR` `Firebase` `Room DB` `MVVM`
+
+- **Problem:** Students struggle to manage academic deadlines and study tasks efficiently.
+- **Solution:** Native Android app with **8 AI-powered tools** for exam assistance, document scanning, deadline management, and study planning.
+- **Impact:** Simplified academic workflows through AI automation and offline data access.
+
+### 🔄 IlmXchange: Study Material Exchange App
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Ilmxchange)
+
+*Contract project* · `Kotlin` `Jetpack Compose` `Firebase` `Supabase`
+
+- **Problem:** Students lack a centralized platform to share and access study materials.
+- **Solution:** Android app enabling resource sharing, discovery, previews, ratings, leaderboards, and an in-app coin system.
+- **Impact:** Enabled collaborative learning and simplified educational resource exchange.
+
+---
+
 ## 🧰 Tech Stack
 
 **📱 Languages & Mobile**
@@ -44,8 +76,8 @@ Flutter & Android Developer with **1+ year of production experience** building a
 
 **🏛️ Architecture & State**
 
-![MVVM](https://img.shields.io/badge/MVVM-2563EB?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2563EB?style=flat-square)
+![MVVM](https://img.shields.io/badge/MVVM-0F766E?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0F766E?style=flat-square)
 ![Provider](https://img.shields.io/badge/Provider-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Riverpod](https://img.shields.io/badge/Riverpod-00A7B5?style=flat-square)
 
@@ -71,7 +103,7 @@ Flutter & Android Developer with **1+ year of production experience** building a
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![ML Kit OCR](https://img.shields.io/badge/Google_ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white)
 ![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white)
-![AI Integration](https://img.shields.io/badge/AI_Integration-7C3AED?style=flat-square)
+![AI Integration](https://img.shields.io/badge/AI_Integration-0F766E?style=flat-square)
 
 **🧠 AI Coding Agents**
 
@@ -94,47 +126,4 @@ Flutter & Android Developer with **1+ year of production experience** building a
 ![GitHub](https://img.shields.io/badge/GitHub-6B7280?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Google Play Store](https://img.shields.io/badge/Play_Store_Deployment-414141?style=flat-square&logo=googleplay&logoColor=white)
-![Debugging](https://img.shields.io/badge/Debugging-2563EB?style=flat-square)
-
----
-
-## 🚀 Featured Projects
-
-### 📚 Board Vibes: Educational Platform &nbsp;![Live](https://img.shields.io/badge/Live_on_Google_Play-2563EB?style=flat-square&logo=googleplay&logoColor=white)
-*Personal project* · `Flutter` `Dart` `Provider` `Firebase` `AdMob` `Local Notifications` `AI`
-
-- **Problem:** Students need accessible learning resources and progress tracking, even offline.
-- **Solution:** Independently developed and published a Flutter app with AI-assisted learning, offline progress tracking, and multi-profile support.
-- **Impact:** Delivered an offline-friendly learning platform, published on the Google Play Store.
-
-### 🧠 UniFlow: AI Student Productivity App
-*Contract project* · `Kotlin` `Gemini AI` `CameraX` `ML Kit OCR` `Firebase` `Room DB` `MVVM`
-
-- **Problem:** Students struggle to manage academic deadlines and study tasks efficiently.
-- **Solution:** Native Android app with **8 AI-powered tools** for exam assistance, document scanning, deadline management, and study planning.
-- **Impact:** Simplified academic workflows through AI automation and offline data access.
-
-### 🔄 IlmXchange: Study Material Exchange App
-*Contract project* · `Kotlin` `Jetpack Compose` `Firebase` `Supabase`
-
-- **Problem:** Students lack a centralized platform to share and access study materials.
-- **Solution:** Android app enabling resource sharing, discovery, previews, ratings, leaderboards, and an in-app coin system.
-- **Impact:** Enabled collaborative learning and simplified educational resource exchange.
-
----
-
-## 💼 Experience
-
-| Role | Company | Period |
-|---|---|---|
-| Android Developer (Part-Time) | AppoMatrix | Aug 2026 - Present |
-| Flutter Developer (Full-Time) | Figover EU OÜ | Oct 2025 - Aug 2026 |
-| Android Developer (Internship) | Appverse Technologies & Figmateq | Sep 2024 - Mar 2025 |
-
-- **AppoMatrix:** Built cryptocurrency mining simulation features; integrated Firebase, Google Sign-In, AdMob, Google Play Billing and background tasks.
-- **Figover EU OÜ:** Built and maintained EU-market product features with Flutter and Dart; integrated Firebase, REST APIs, WebSockets and third-party tools.
-- **Appverse Technologies & Figmateq:** Built and debugged 6 Android apps in Java/Kotlin; designed offline-first features optimized for low-end devices. Letter of recommendation available.
-
-## 🎓 Education
-
-**Associate Degree in Computer Science (ADS)**, BZU · 2021 - 2023 · CGPA 3.36 / 4.00
+![Debugging](https://img.shields.io/badge/Debugging-0F766E?style=flat-square)
