@@ -34,7 +34,7 @@ Flutter & Android Developer with **1+ year of production experience** building a
 
 ### 📚 Board Vibes: Educational Platform
 [![Google Play](https://img.shields.io/badge/Live_on_Google_Play-0F766E?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.areej.board_vibes&pcampaignid=web_share)
-[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/boardvibes)
+[![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/boardvibes)
 
 *Personal project* · `Flutter` `Dart` `Provider` `Firebase` `AdMob` `Local Notifications` `AI`
 
@@ -43,7 +43,7 @@ Flutter & Android Developer with **1+ year of production experience** building a
 - **Impact:** Delivered an offline-friendly learning platform, published on the Google Play Store.
 
 ### 🧠 UniFlow: AI Student Productivity App
-[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Uniflow)
+[![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Uniflow)
 
 *Contract project* · `Kotlin` `Gemini AI` `CameraX` `ML Kit OCR` `Firebase` `Room DB` `MVVM`
 
@@ -52,7 +52,7 @@ Flutter & Android Developer with **1+ year of production experience** building a
 - **Impact:** Simplified academic workflows through AI automation and offline data access.
 
 ### 🔄 IlmXchange: Study Material Exchange App
-[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-6B7280?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Ilmxchange)
+[![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Areejdevpk/Ilmxchange)
 
 *Contract project* · `Kotlin` `Jetpack Compose` `Firebase` `Supabase`
 
@@ -127,3 +127,21 @@ Flutter & Android Developer with **1+ year of production experience** building a
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Google Play Store](https://img.shields.io/badge/Play_Store_Deployment-414141?style=flat-square&logo=googleplay&logoColor=white)
 ![Debugging](https://img.shields.io/badge/Debugging-0F766E?style=flat-square)
+
+---
+
+<div align="center">
+
+### 💬 Mindset
+
+> **"I don't wait for perfect conditions. I build, ship, and improve."**
+
+> **"Confidence is not knowing everything. It's trusting yourself to figure it out."**
+
+> **"Clean code, clear goals, relentless growth."**
+
+<br/>
+
+<sub>⭐ Thanks for stopping by. Let's build something great together.</sub>
+
+</div>
